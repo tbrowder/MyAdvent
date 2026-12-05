@@ -1,14 +1,13 @@
 Santa's Checkwriter
 ===================
 
-**Automating Checkwriting**
+**Automating Check Writing**
 
-Santa's finance departmwnt continued to modernize. It was updating
-the checkwriting process to satisfy new legal requirements around
-the world to increase the security of financial transactions.
-In doing so, the department required a method to
-automate checkwriting for U.S.A. vendors,
-thus the birth of the new Raku *Checkwriter* module.
+Santa's finance departm4nt continued to modernize. It was updating the
+check writing process to satisfy new legal requirements around the
+world to increase the security of financial transactions.  In doing
+so, the department required a method to automate check writing for
+U.S.A. vendors, thus the birth of the new Raku *Checkwriter* module.
 (which can also be used by private individuals),
 
 NOTE: Other countries have greatly reduced check usage and to use one
@@ -21,7 +20,7 @@ stock. And that required selection of the paper which would be Letter
 sized and in two formats:
 
 1. One check at the top of the page (for single check generation)
-2. Yhree checks on the page (for bulk check generation)
+2. Three checks on the page (for bulk check generation)
 
 Two sources of reasonably-priced suitable check paper were found:
 
@@ -51,9 +50,8 @@ used for other printers when necessary.
 The font selected was the free and open-source Nimra-Regular.otf which
 is now embedded with *Checkwriter*.
 
-The ultimate test was to see if a vendor could
-successfully cash a check produced by *Checkwriter*
-without the use of magnetic ink.
+The ultimate test was to see if a vendor could successfully cash a
+check produced by *Checkwriter* without the use of magnetic ink.
 
 That was accomplished successfully, so the go/no-o test led to the
 other parts of the project: making it easily usable by other people or
@@ -65,9 +63,8 @@ format produced for Santa Claus
  and
   [here](check-register.pdf)
 
-The *Checkwriter* module can now produce single
-checks, but it is still under development. It
-will take some careful additions to do the
+The *Checkwriter* module can now produce single checks, but it is
+still under development. It will take some careful additions to do the
 folowing:
 
 1. Allow automated checkwriting with data coming
@@ -80,7 +77,7 @@ Summary
 
 The *Checkwriter* module can be a very merry gift to those who have
 trouble writing clearly on very tiny personal checks. Pair it with a
-signature stamp and checkwriting becomes a pleasure for old and young
+signature stamp and check writing becomes a pleasure for old and young
 alike.  Interested users are encouraged to observe the ongoing
 development and file issues for fixes or improvements.
 
@@ -89,7 +86,8 @@ Epilogue
 
 Don't forget the "reason for the season:" ✝
 
-As I always end these jottings, in the words of Charles Dickens' Tiny Tim, "**may God bless Us, Every one!**" [2]
+As I always end these jottings, in the words of Charles Dickens' Tiny
+Tim, "**may God bless Us, Every one!**" [1]
 
 Footnotes
 ---------
