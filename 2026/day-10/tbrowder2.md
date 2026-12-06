@@ -7,7 +7,8 @@ The *Checkwriter* system is
 working fine on one-off check
 creation, but it needs to be
 finished into a usable product
-in the accounting process.
+in the modern accounting process
+for personal or business use .
 
 
 
