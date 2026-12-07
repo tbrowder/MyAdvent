@@ -3,7 +3,7 @@ Santa's Checkwriter - Part 2
 
 **The Nitty Gritty Work**
 
-or
+	or
 
 **From Check-writing to Accounting**
 
@@ -14,14 +14,30 @@ modern accounting process for personal or business use.
 ### More work for Santa’s elves
 
 Following the successful initial development of the Raku Checkwriter
-module, Santa’s finance department knew that merely producing
-checks was not enough:
-
-One of the accounting elves pointed out that every check written also
+module to print a cashable check, Santa’s finance department knew that merely producing
+checks was not enough.
+As one of the accounting elves pointed out, every check written also
 required an entry in the appropriate check register. Furthermore,
-deposits had to be recorded, balances maintained, and mistakes
+deposits had to be recorded, account balances maintained, and mistakes
 corrected.
 
+But the first step is to enhance *Checkwriter* to ensure
+both personal and company use could go from check-writing
+to managing and tracking all the data and stages of processing of
+a single check.
+
+Data will be kept in a relational database with
+the following tables:
+
+
+The C<checkwriter> binary now has more modes
+of operation and associated dialogs:
+
+
+
+
+###############################
+# text below is mostly obsolete
 Surely Raku could help with all of that!
 
 
