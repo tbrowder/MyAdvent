@@ -26,6 +26,17 @@ both personal and company use could go from check-writing
 to managing and tracking all the data and stages of processing of
 a single check.
 
+Anatomy of a check
+------------------
+
+After a check is printed and ready for submission, it will
+go through several stages in its journey to its
+final entry in the accounting cycle:
+
+
+
+
+
 Data will be kept in a relational database with
 the following tables:
 

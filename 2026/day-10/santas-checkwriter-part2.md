@@ -225,7 +225,7 @@ once.
 
 The sequence is:
 
-1. Entr or import the check information.
+1. Enter or import the check information.
 2. Validate the information.
 3. Generate the check PDF.
 4. Record the issued check in the account’s transaction register.
