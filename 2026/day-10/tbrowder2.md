@@ -21,30 +21,47 @@ required an entry in the appropriate check register. Furthermore,
 deposits had to be recorded, account balances maintained, and mistakes
 corrected.
 
-But the first step is to enhance *Checkwriter* to ensure
-both personal and company use could go from check-writing
+the first step is to enhance *Checkwriter* to ensure
+both personal and company use can go from check-writing
 to managing and tracking all the data and stages of processing of
 a single check.
 
-Anatomy of a check
-------------------
+Life cycle of a check
+---------------------
 
-After a check is printed and ready for submission, it will
-go through several stages in its journey to its
-final entry in the accounting cycle:
+The check for a given account and amount is printed
+and signed by an authorized person. It is convenient
+to have a bank-approved signature stamp obtained
+for ease of check production. Of course the stamp
+must be under strict control.
+An excellent and inexpensive choice is
+currently available at Amazon:
 
+Promot P4-1847 
+Custom Signature Stamp 
+Personalized Self Inking Stamp (Medium)
+Refillable Ink Pad
+Cost: $12.25 from Amazon on Dec 1, 2026
 
+The register
 
-
-
-Data will be kept in a relational database with
+Check data will be kept in a relational database with
 the following tables:
 
 
-The C<checkwriter> binary now has more modes
-of operation and associated dialogs:
+In the process of preparing a check (commonly called "cutting"), it will
+go through several stages in its journey to its
+final entry in the accounting cycle.
 
+1. Prepare the check
 
+Using *Checkwriter: enter the check number, date, amount, payee, and memo data.
+Note the check number is automatically
+the next one available. It may be overriden if need be.
+The dialog will ask for the user's name for the register.
+The output is a PDF which is printed on check paper.
+
+2. Process the check
 
 
 ###############################
