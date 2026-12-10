@@ -13,7 +13,7 @@ modern accounting process for personal or business use.
 
 ### More work for Santa’s elves
 
-Following the successful initial development of the Raku Checkwriter
+Following the successful initial development of the Raku *Checkwriter*
 module to print a cashable check, Santa’s finance department knew that
 merely producing checks was not enough.  As one of the accounting
 elves pointed out, every check written also required an entry in the
@@ -40,6 +40,7 @@ Refillable Ink Pad
 Cost: $12.25 from Amazon on Dec 1, 2026
 
 The register
+------------
 
 Check data will be kept in a relational database with
 the following code showing the pertinent transactions:
@@ -50,7 +51,7 @@ unit module Checkwriter::Register;
 use DB::SQLite;
 
 our sub open-register(
-    Str:D $account-id = 'hancock-whitney'
+    Str:D $account-id = 'hancock-whitney' # unique name for the target bank
     --> DB::SQLite
 ) is export {
     die "Invalid account ID"
@@ -174,7 +175,7 @@ the accounting cycle.
 
 1. Prepare the check
 
-Using *Checkwriter: enter the check number, date, amount, payee, and
+Using *Checkwriter* enter the check number, date, amount, payee, and
 memo data.  Note the check number is automatically the next one
 available. It may be overriden if need be.  The dialog will ask for
 the user's name for the register.  The output is a PDF which is
@@ -189,12 +190,13 @@ Approve the printed check and deliver it to the recipient.
 If the bank shows it cashed, update the database register accordingly.
 Otherwise, take appropriate steps to correct the situation.
 
-AUTHOR NOTES
+Usage Notes
+-----------
 
-Some of the features of Raku that make it particularly
-attractive for such an accounting task:
+There some features of Raku that make it particularly
+attractive for such an accounting programming task:
 
-- Native Unicode support
+- Native Unicode support (for multi-language use)
 - Rational arithmetic for monetary calculations
 - Easily constructed classes
 - Powerful regular expressions for input validation
@@ -214,6 +216,7 @@ my $payee = 'North Pole Hardware';
 ```
 
 Other construction details
+--------------------------
 
 ### MICR — Magnetic Ink Character Recognition
 
@@ -246,36 +249,51 @@ The symbols are:
 | ⑉ | Dash |
 
 Unlike ordinary text, MICR characters require careful
-positioning. Consequently, *Checkwriter* provides diagnostic facilities
-to examine the placement of individual characters.
+positioning in order to be read correctly. Consequently, 
+*Checkwriter* provides diagnostic facilities
+to examine and modify the placement of individual characters.
 
 Producing a visually attractive check and producing a reliably
 machine-readable check are two somewhat different problems!
 
 Although an experimental check printed without magnetic ink was
-successfully processed, that experience does not guarantee acceptance
+successfully processed by the target bank, that experience does not guarantee acceptance
 by other banks. Users should consult their financial institutions
 before using self-printed checks.
 
 The current *Checkwriter* uses the same check pattern for common
 elements used for a new checking account. Only the account name,
 address, routing and account MICR numbers, and bank name are different
-for a new company or bank.
+for a new company or bank. That resulting check should be
+accetable since the actual design is not critcal in the
+machine reading process. 
+
+Here is an example of a check prepared for another company
+that would be produced by degault:
+
+   XXXXXXXXXXXX
+
+
+
+
+But in all cases the target institution
+should be consulted.
 
 The process followed by the author to get the first check approved was:
 
 1. Select a suitable vendor who would accept the challenge of a
-   possible rejected check and assure him or her that you would pay
-   with a known good check in case of a failure.
+   possible rejected check. Assure him or her that they would be paid
+   with a known good check in case of a failure of the new check to be cleared
+   at their bank.
 
 2. Have the check pass the local bank's optical scanning process
    successfully. This step took two visits to the local bank.
 
 3. Pay a vendor with the check and remind him or her of the possibilty
-   that it would be rejected.
+   that it could be rejected.
 
 4. See confirmation that the check was accepted in your
-   bank as a withdrawal..
+   bank as a withdrawal.
 
 The author is happy to help a user
 adapt to using the system.
@@ -284,8 +302,11 @@ adapt to using the system.
 Summary
 -------
 
-Raku is a wonderful programming language and it makes life easy for
-many useful tasks.
+Raku is a wonderful programming language, and it makes life easy for
+many useful tasks as demonstrated by the check creation
+and accounting module, *Checkwriter*. Santa was again grateful 
+he had approved Raku as the primary computing language
+in the modernization of his industry.
 
 
 Epilogue
