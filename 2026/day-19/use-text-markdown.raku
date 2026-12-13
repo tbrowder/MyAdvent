@@ -11,7 +11,6 @@ if not @*ARGS {
     modes
       1
         # from the Text::Markdown module
-        use Text::Markdown;
         # Using raw Markdown directly
         my $md = Text::Markdown.new($raw-md);
         say $md.render;
@@ -23,8 +22,8 @@ if not @*ARGS {
 
       3
         # Using file
-        use Text::Markdown;
-        my $md = parse-markdown-from-file($filename);
+        my $md = parse-markdown-from-file($raw-md);
+        say $md;
 
     HERE
     exit;
@@ -39,6 +38,22 @@ unless $mode ~~ /1|2|3/ {
     exit;
 }
 
+with $mode {
+    when 1 {
+        my $md = Text::Markdown.new($raw-md);
+        say $md.render;
+    }
+    when 2 {
+        my $md = parse-markdown($raw-md);
+        say $md.to_html;
+    }
+    when 3 {
+        use Text::Markdown;
+        my $md = parse-markdown-from-file($filename);
+        say $md;
+    }
+
+}
 
 
 
