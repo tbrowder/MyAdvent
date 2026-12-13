@@ -1,10 +1,10 @@
-# Santa Meets Ebenezer
+# Santa Meets Ebenezer Scrooge
 
 ## Some Christmas Thoughts on the Future of Raku
 
 By Tom Browder (@tbrowder)
 
-<! ![Santa and his aging elves consider the challenges facing the Raku community while the Mr. Scrooge looks on.](santa-meets-ebenezer.jpg)>
+<!-- ![Santa and his aging elves consider the challenges facing the Raku community while the Mr. Scrooge looks on.](santa-meets-ebenezer.jpg) -->
 
 ### An unexpected visitor
 
@@ -51,7 +51,7 @@ of users and contributors.
 
 ### Where are the younger programmers?
 
-Mr. Scrooge continued:
+Scrooge continued:
 
 “Surely there must be thousands of young programmers looking for an
 interesting and powerful programming language. Why aren't more of them
@@ -88,7 +88,7 @@ from Raku rather than assuming we already know.
 
 ### The packaging problem
 
-Mr. Scrooge wandered over to an elf who was preparing a new Raku
+Scrooge wandered over to an elf who was preparing a new Raku
 module for publication.
 
 “Why,” he asked, “does every elf seem to have a slightly different way
@@ -178,7 +178,7 @@ programmers more time to enjoy the creative aspects of Raku.
 
 ### The problem of abandoned modules
 
-Mr. Scrooge discovered another interesting feature of the Raku
+Scrooge discovered another interesting feature of the Raku
 ecosystem.
 
 Some modules that appear attractive to prospective users have not been
@@ -383,20 +383,20 @@ and new ideas that we have not considered.
 
 We need both.
 
-### Perhaps Ebenezer Had a Point
+### Perhaps Scrooge Had a Point
 
-Santa looked at Mr. Scrooge and smiled.
+Santa looked at Scrooge and smiled.
 
 “You know, some of your criticisms are quite reasonable.”
 
-Ebeneezer looked surprised.
+Scrooge looked surprised.
 
 He had expected an argument.
 
 Instead, Santa invited him into the workshop, offered him a cup of hot
 chocolate, and asked whether he would like to learn Raku.
 
-Ebeneezer hesitated.
+Scrooge hesitated.
 
 “Does it run on Linux?”
 
@@ -414,7 +414,7 @@ Ebeneezer hesitated.
 
 Santa smiled again.
 
-Ebeneezer pulled up a chair.
+Scrooge pulled up a chair.
 
 Perhaps the Raku community had just acquired another programmer.
 
