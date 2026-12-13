@@ -2,7 +2,8 @@
 
 use Text::Markdown;
 
-my $raw-md = "santa-meets-ebenezer.md";
+my $filename = "santa-meets-ebenezer.md";
+my $raw-md   = $filename.IO.slurp;
 
 if not @*ARGS {
     print q:to/HERE/;
@@ -18,11 +19,11 @@ if not @*ARGS {
       2
         # Or alternatively
         my $md = parse-markdown($raw-md);
-        say $md.to_html;
+        say $md.to-html;
 
       3
         # Using file
-        my $md = parse-markdown-from-file($raw-md);
+        my $md = parse-markdown-from-file($filename);
         say $md;
 
     HERE
