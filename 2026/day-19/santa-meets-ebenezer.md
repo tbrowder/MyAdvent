@@ -4,8 +4,7 @@
 
 By Tom Browder (@tbrowder)
 
-![Santa and his aging elves consider the challenges facing the
-Raku community while the Mr. Scrooge looks on.](santa-meets-ebenezer.jpg)
+<! ![Santa and his aging elves consider the challenges facing the Raku community while the Mr. Scrooge looks on.](santa-meets-ebenezer.jpg)>
 
 ### An unexpected visitor
 
