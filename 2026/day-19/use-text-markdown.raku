@@ -49,7 +49,7 @@ with $mode {
     }
     when 3 {
         use Text::Markdown;
-        my $md = parse-markdown-from-file($filename);
+        my $md = parse-markdown-from-file($raw-md);
         say $md;
     }
 
