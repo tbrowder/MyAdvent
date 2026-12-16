@@ -49,21 +49,31 @@ one of them! Rather, it is a recognition that the long-term health of
 any programming language depends on attracting successive generations
 of users and contributors.
 
+### How well-known is Raku?
+
+One way to look at that question is to look ate usage indices. Two
+respected ones are the [TIOBE Index (TI)](https://www.tiobe.com) and the
+IEEE Spectrum magazine's list of top programming languages..
+
+In the TI for December 2026 Perl is number 15 but Raku is not in the
+top 100.  Note one encouraging statement from the TIOBE Index is that
+thre is"a gradual shift in software development from Windows to
+Linux." That's particularly good because Raku is not well supported on
+Windows.
+
+In general, the Spectrum lists Python as the most used language, Perl
+midway, and Raku as a niche language.
+
 ### Where are the younger programmers?
 
-Scrooge continued:
+Scrooge continued: “Surely there must be thousands of young
+programmers looking for an interesting and powerful programming
+language. Why aren't more of them here?”
 
-“Surely there must be thousands of young programmers looking for an
-interesting and powerful programming language. Why aren't more of them
-here?”
-
-That is a good question.
-
-Although we should be cautious about drawing conclusions without
-reliable demographic data, the apparent scarcity of younger Raku
-contributors is a concern.
-
-We should be making greater efforts to introduce Raku to:
+That is a good question. Although we should be cautious about drawing
+conclusions without reliable demographic data, the apparent scarcity
+of younger Raku contributors is a concern. We should be making greater
+efforts to introduce Raku to:
 
 - High school and university students
 - Computer science instructors
@@ -73,12 +83,14 @@ We should be making greater efforts to introduce Raku to:
 - Students in engineering, mathematics, and the sciences
 
 Raku has many features that make it an interesting language for
-teaching programming.
+teaching programming. Its native Unicode support, grammars, rational
+arithmetic, flexible object system, and expressive syntax offer
+opportunities to explore programming concepts that are less readily
+accessible in some other languages.
 
-Its native Unicode support, grammars, rational arithmetic, flexible
-object system, and expressive syntax offer opportunities to explore
-programming concepts that are less readily accessible in some other
-languages.
+A Raku blog has a slide show [here]() that tries to show
+some of the practical reasons to use Raku for young
+progammers (or "coders" as youngsters say these days).
 
 Perhaps we should be developing more instructional material
 specifically for younger programmers.
@@ -88,17 +100,14 @@ from Raku rather than assuming we already know.
 
 ### The packaging problem
 
-Scrooge wandered over to an elf who was preparing a new Raku
-module for publication.
-
-“Why,” he asked, “does every elf seem to have a slightly different way
-of packaging a Raku module?”
+Scrooge wandered over to an elf who was preparing a new Raku module
+for publication. “Why,” he asked, “does every elf seem to have a
+slightly different way of packaging a Raku module?”
 
 Another uncomfortable question!
 
 We have some excellent tools available to help create and maintain
 Raku distributions, particularly App::Mi6 and Mi6::Helper.
-
 Nevertheless, the community could benefit from greater agreement on
 what constitutes a well-prepared Raku distribution.
 
@@ -127,7 +136,6 @@ My-Module/
 ```
 
 Not every distribution needs every directory or file, of course.
-
 However, a reasonably consistent structure would make it easier for
 programmers to understand, test, maintain, and contribute to
 unfamiliar Raku distributions.
@@ -147,10 +155,8 @@ Among the practices worth encouraging are:
 - Properly maintained change histories
 
 Tools such as App::Mi6 and Mi6::Helper can help automate much of that
-work.
-
-Why should every new Raku module author have to rediscover the same
-packaging techniques?
+work. Why should every new Raku module author have to rediscover the
+same packaging techniques?
 
 ### TIMTOWTDI versus standardization
 
@@ -158,35 +164,29 @@ One of the features I particularly enjoy about Raku is its philosophy:
 
 **There Is More Than One Way To Do It.**
 
-TIMTOWTDI!
+**TIMTOWTDI!**
 
 That philosophy encourages experimentation, creativity, and
 accommodation of different programming styles and abilities.
 
 But there is an important distinction between flexibility in writing
-software and consistency in distributing software.
-
-We can encourage programmers to express themselves freely in their
-Raku code while simultaneously encouraging sound, recognizable
-packaging practices.
+software and consistency in distributing software.  We can encourage
+programmers to express themselves freely in their Raku code while
+simultaneously encouraging sound, recognizable packaging practices.
 
 Standardization of distribution infrastructure need not imply
-standardization of programming style.
-
-Indeed, by automating the routine aspects of packaging, we give
-programmers more time to enjoy the creative aspects of Raku.
+standardization of programming style.  Indeed, by automating the
+routine aspects of packaging, we give programmers more time to enjoy
+the creative aspects of Raku.
 
 ### The problem of abandoned modules
 
 Scrooge discovered another interesting feature of the Raku
-ecosystem.
-
-Some modules that appear attractive to prospective users have not been
-maintained for years.
+ecosystem. Some modules that appear attractive to prospective users
+have not been maintained for years.
 
 Of course, an old module is not necessarily a bad module. Some
 software continues to work perfectly well without frequent changes.
-
 But prospective users need better ways to distinguish between stable
 software and abandoned software.
 
@@ -209,21 +209,15 @@ licenses.
 
 ### Where are the working programmers?
 
-Scrooge had another question.
-
-“Why do I hear so much about what Raku can do, but so little about
-what people are actually doing with it?”
+Scrooge had another question. “Why do I hear so much about what Raku
+can do, but so little about what people are actually doing with it?”
 
 We in the Raku community sometimes seem to spend a great deal of time
-talking to one another.
+talking to one another.  We discuss language features, compiler
+internals, syntax, performance, and the finer points of programming.
 
-We discuss language features, compiler internals, syntax, performance,
-and the finer points of programming.
-
-Those discussions are valuable.
-
-But how often do we communicate with programmers who are not already
-using Raku?
+Those discussions are valuable.  But how often do we communicate with
+programmers who are not already using Raku?
 
 There are many working programmers who might benefit from Raku without
 necessarily abandoning their existing programming languages.
@@ -242,10 +236,9 @@ Consider some of the practical applications:
 - Parsing complicated file formats
 
 We do not need to convince a Python, Perl, JavaScript, or C++
-programmer to abandon a familiar language.
-
-We need only demonstrate that Raku may be a particularly good tool for
-solving some of that programmer's problems.
+programmer to abandon a familiar language.  We need only demonstrate
+that Raku may be a particularly good tool for solving some of that
+programmer's problems.
 
 ### Show, don't just tell
 
@@ -254,14 +247,11 @@ practical Raku application for producing bank checks and, eventually,
 managing check registers.
 
 It is not a revolutionary application.
-
 It does not require artificial intelligence, a complicated web
 framework, or an enormous computing infrastructure.
-
 It solves a relatively ordinary problem.
 
 And that is precisely why such projects are important.
-
 We need more articles demonstrating how Raku can solve everyday
 problems.
 
@@ -270,7 +260,6 @@ working programs, sample input, sample output, installation
 instructions, and explanations of why Raku was chosen.
 
 The Raku Advent Calendar is an excellent vehicle for such articles.
-
 But Christmas comes only once a year!
 
 We should be publishing such material throughout the year, and in
@@ -317,7 +306,7 @@ There is another opportunity that deserves our attention.
 Artificial intelligence tools are increasingly being used by working
 programmers.
 
-Unfortunately, because Raku is less widely used than several other
+Unfortunately, perhaps because Raku is less widely used than many other
 programming languages, AI-generated Raku code can contain errors,
 obsolete techniques, and even syntax borrowed from other languages.
 
@@ -336,12 +325,9 @@ assistant when used with appropriate care.
 
 ### A Christmas wish list for Raku
 
-Santa sat down and began preparing another Christmas list.
-
-This one was not a list of toys.
-
-It was a list of things he would like to see the Raku community
-accomplish:
+Santa sat down and began preparing another Christmas list.  This one
+was not a list of toys.  It was a list of things he would like to see
+the Raku community accomplish:
 
 1. Make a deliberate effort to attract younger programmers.
 2. Encourage experienced programmers to mentor newcomers.
@@ -359,17 +345,13 @@ accomplish:
 14. Make Raku.land better
 
 None of those objectives requires a fundamental change to the Raku
-language.
-
-They require cooperation, organization, communication, and a
-willingness to look beyond our existing community.
+language.  They require cooperation, organization, communication, and
+a willingness to look beyond our existing community.
 
 ### What can each of us do?
 
 We need not wait for a committee, a foundation, or a new
-organizational structure.
-
-Each of us can make a contribution.
+organizational structure.  Each of us can make a contribution.
 
 We can improve the documentation of one of our modules, add a working
 example, help a newcomer, write an article, repair an abandoned
@@ -386,12 +368,9 @@ We need both.
 ### Perhaps Scrooge Had a Point
 
 Santa looked at Scrooge and smiled.
-
 “You know, some of your criticisms are quite reasonable.”
 
-Scrooge looked surprised.
-
-He had expected an argument.
+Scrooge looked surprised.  He had expected an argument.
 
 Instead, Santa invited him into the workshop, offered him a cup of hot
 chocolate, and asked whether he would like to learn Raku.
@@ -404,7 +383,7 @@ Scrooge hesitated.
 
 “And Windows?”
 
-“Yes.”
+“Yes, sometimes.”
 
 “And macOS?”
 
