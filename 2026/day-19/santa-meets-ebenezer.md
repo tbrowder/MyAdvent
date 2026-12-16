@@ -397,7 +397,7 @@ Scrooge pulled up a chair.
 
 Perhaps the Raku community had just acquired another programmer.
 
-### A final thought
+### Summary
 
 The greatest threat to Raku may not be a competing programming
 language, a missing language feature, or an insufficiently optimized
@@ -408,3 +408,19 @@ that.
 Sometimes a little devil's advocacy is exactly what a community needs.
 
 Merry Christmas to all, and to all a good Raku!
+
+Epilogue
+--------
+
+Don't forget the "reason for the season:" ✝
+
+As I always end these jottings, in the words of Charles Dickens' Tiny
+Tim, "**may God bless Us, Every one!**" [1]
+
+Footnotes
+---------
+
+1. *A Christmas Carol*, a short story by Charles Dickens (1812-1870),
+   a well-known and popular Victorian author whose many works include
+   *The Pickwick Papers*, *Oliver Twist*, *David Copperfield*, *Bleak
+   House*, *Great Expectations*, and *A Tale of Two Cities*.
