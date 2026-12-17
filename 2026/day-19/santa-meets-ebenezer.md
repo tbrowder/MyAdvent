@@ -57,7 +57,7 @@ IEEE Spectrum magazine's list of top programming languages..
 
 In the TI for December 2026 Perl is number 15 but Raku is not in the
 top 100.  Note one encouraging statement from the TIOBE Index is that
-thre is"a gradual shift in software development from Windows to
+thre is "a gradual shift in software development from Windows to
 Linux." That's particularly good because Raku is not well supported on
 Windows.
 
@@ -88,7 +88,7 @@ arithmetic, flexible object system, and expressive syntax offer
 opportunities to explore programming concepts that are less readily
 accessible in some other languages.
 
-A Raku blog has a slide show [here]() that tries to show
+A Raku blog has an article [here]() that tries to show
 some of the practical reasons to use Raku for young
 progammers (or "coders" as youngsters say these days).
 
@@ -185,7 +185,7 @@ Scrooge discovered another interesting feature of the Raku
 ecosystem. Some modules that appear attractive to prospective users
 have not been maintained for years.
 
-Of course, an old module is not necessarily a bad module. Some
+Of course an old module is not necessarily a bad module. Some
 software continues to work perfectly well without frequent changes.
 But prospective users need better ways to distinguish between stable
 software and abandoned software.
@@ -268,14 +268,12 @@ encounter it. Our geniuses like the following should be being
 invited to academic symposia:
 
 - Anton Antonov
-- Anton Shitov
-- Dr. ?
+- Andrey Shitov
 
 ### Making the first hour with Raku a good one
 
-Imagine a working programmer who has just discovered Raku.
-
-What happens next?
+Imagine a working programmer who has just discovered Raku. What
+happens next?
 
 Can that programmer easily install a current version of Rakudo?
 
@@ -365,7 +363,7 @@ and new ideas that we have not considered.
 
 We need both.
 
-### Perhaps Scrooge Had a Point
+### Perhaps Scrooge had a Point
 
 Santa looked at Scrooge and smiled.
 “You know, some of your criticisms are quite reasonable.”
